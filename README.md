@@ -145,6 +145,13 @@ Cette documentation a une valeur à la fois:
 - **opérationnelle**, parce qu'elle intègre supervision, logs, accès distant et gestion des secrets ;
 - **pédagogique**, parce qu'elle explique les choix, les limites et les résultats de manière structurée.
 
+## Licence
+
+Ce dépôt ne contient pas encore de fichier `LICENSE` dédié.
+
+En l'état, la documentation et les livrables sont donc publiés **sans licence explicite définie dans le dépôt**.
+Si tu veux une diffusion claire sur GitHub, il faudra ajouter ensuite une licence formelle comme `MIT`, `Apache-2.0` ou une licence plus restrictive selon l'usage attendu.
+
 ## Statut Git Dans Ce Dossier
 
 Le dossier fourni actuellement ne contient pas de dépôt Git initialisé localement: aucun dossier `.git` n'est présent.  
