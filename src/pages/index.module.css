@@ -1,0 +1,306 @@
+.heroBanner {
+  background:
+    linear-gradient(90deg, rgba(6, 8, 7, 0.92), rgba(6, 8, 7, 0.68)),
+    linear-gradient(180deg, rgba(36, 209, 126, 0.12), rgba(255, 90, 95, 0.1)),
+    var(--hero-image) center / cover no-repeat;
+  color: #f6fbf8;
+  min-height: min(640px, calc(100svh - var(--ifm-navbar-height) - 56px));
+  overflow: hidden;
+  padding: 5rem 0;
+  position: relative;
+}
+
+.heroBanner::after {
+  background-image:
+    linear-gradient(rgba(246, 251, 248, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(246, 251, 248, 0.08) 1px, transparent 1px);
+  background-size: 44px 44px;
+  content: '';
+  inset: 0;
+  opacity: 0.28;
+  pointer-events: none;
+  position: absolute;
+}
+
+.heroContent {
+  max-width: 860px;
+  position: relative;
+  text-align: left;
+  z-index: 1;
+}
+
+.eyebrow,
+.sectionKicker {
+  color: #24d17e;
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  margin: 0 0 0.75rem;
+  text-transform: uppercase;
+}
+
+.heroTitle {
+  color: #ffffff;
+  font-size: 4.9rem;
+  line-height: 1;
+  margin-bottom: 1rem;
+  max-width: 780px;
+}
+
+.heroSubtitle {
+  color: #dce8e1;
+  font-size: 1.2rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  max-width: 680px;
+}
+
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    min-height: auto;
+    padding: 4rem 0 3.5rem;
+  }
+
+  .heroTitle {
+    font-size: 2.5rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1rem;
+  }
+}
+
+.buttons {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.primaryButton,
+.secondaryButton,
+.downloadButton {
+  border-radius: 8px;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+.primaryButton {
+  background: #24d17e;
+  border-color: #24d17e;
+  color: #07110c;
+}
+
+.primaryButton:hover {
+  background: #6ee7a8;
+  border-color: #6ee7a8;
+  color: #07110c;
+}
+
+.secondaryButton {
+  background: rgba(246, 251, 248, 0.1);
+  border-color: rgba(246, 251, 248, 0.55);
+  color: #f6fbf8;
+}
+
+.secondaryButton:hover {
+  background: rgba(246, 251, 248, 0.2);
+  border-color: #f6fbf8;
+  color: #ffffff;
+}
+
+.downloadButton {
+  background: transparent;
+  border-color: rgba(36, 209, 126, 0.45);
+  color: #24d17e;
+}
+
+.downloadButton:hover {
+  background: #24d17e;
+  border-color: #24d17e;
+  color: #07110c;
+}
+
+.commandCenter {
+  background: #f6fbf8;
+  padding: 4.5rem 0;
+}
+
+.commandGrid {
+  align-items: center;
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: minmax(0, 0.9fr) minmax(320px, 1.1fr);
+}
+
+.commandCopy h2 {
+  color: #101412;
+  font-size: 2.25rem;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+}
+
+.commandCopy p {
+  color: #43524a;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.signalPanel {
+  background: #101412;
+  border: 1px solid rgba(16, 20, 18, 0.14);
+  border-radius: 8px;
+  box-shadow: 0 24px 60px rgba(16, 20, 18, 0.2);
+  overflow: hidden;
+}
+
+.signalImage {
+  aspect-ratio: 16 / 9;
+  display: block;
+  height: auto;
+  object-fit: cover;
+  width: 100%;
+}
+
+.signalStats {
+  display: grid;
+  gap: 1px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.signalStats span {
+  background: #151c18;
+  color: #bff7d9;
+  font-size: 0.9rem;
+  font-weight: 800;
+  min-height: 48px;
+  padding: 0.9rem;
+  text-align: center;
+}
+
+.pentestSpotlight {
+  background: linear-gradient(180deg, #eaf6ef 0%, #f6fbf8 100%);
+  padding: 0 0 4.5rem;
+}
+
+.pentestGrid {
+  background:
+    linear-gradient(135deg, rgba(36, 209, 126, 0.14), rgba(32, 197, 214, 0.08)),
+    #101412;
+  border: 1px solid rgba(16, 20, 18, 0.12);
+  border-radius: 8px;
+  box-shadow: 0 24px 60px rgba(16, 20, 18, 0.18);
+  color: #f6fbf8;
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: minmax(0, 0.95fr) minmax(320px, 1.05fr);
+  padding: 2.2rem;
+}
+
+.pentestCopy h2 {
+  color: #ffffff;
+  font-size: 2.2rem;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+}
+
+.pentestCopy p:last-of-type {
+  color: #d9e7e0;
+  font-size: 1.03rem;
+  line-height: 1.75;
+  margin-bottom: 1.5rem;
+}
+
+.pentestPanel {
+  display: grid;
+  gap: 1rem;
+}
+
+.pentestBadgeRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.pentestBadge {
+  background: rgba(246, 251, 248, 0.08);
+  border: 1px solid rgba(246, 251, 248, 0.14);
+  border-radius: 999px;
+  color: #bff7d9;
+  font-size: 0.82rem;
+  font-weight: 800;
+  padding: 0.5rem 0.85rem;
+  text-transform: uppercase;
+}
+
+.pentestMetricGrid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.pentestMetricCard {
+  background: rgba(15, 21, 18, 0.88);
+  border: 1px solid rgba(246, 251, 248, 0.08);
+  border-radius: 8px;
+  display: grid;
+  gap: 0.65rem;
+  min-height: 100%;
+  padding: 1.1rem;
+}
+
+.pentestMetricCard strong {
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.pentestMetricCard span {
+  color: #cfe0d7;
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+
+@media screen and (max-width: 760px) {
+  .buttons {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .buttons a {
+    width: 100%;
+  }
+
+  .commandCenter {
+    padding: 3rem 0;
+  }
+
+  .commandGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .commandCopy h2 {
+    font-size: 1.9rem;
+  }
+
+  .pentestSpotlight {
+    padding-bottom: 3rem;
+  }
+
+  .pentestGrid {
+    grid-template-columns: 1fr;
+    padding: 1.5rem;
+  }
+
+  .pentestCopy h2 {
+    font-size: 1.85rem;
+  }
+
+  .pentestMetricGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .signalStats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

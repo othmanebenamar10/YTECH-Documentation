@@ -1,0 +1,206 @@
+:root {
+  --ifm-color-primary: #168a57;
+  --ifm-color-primary-dark: #12774b;
+  --ifm-color-primary-darker: #106d45;
+  --ifm-color-primary-darkest: #0b5636;
+  --ifm-color-primary-light: #1aa768;
+  --ifm-color-primary-lighter: #24d17e;
+  --ifm-color-primary-lightest: #6ee7a8;
+  --ifm-background-color: #f6fbf8;
+  --ifm-code-font-size: 95%;
+  --ifm-font-color-base: #101412;
+  --ifm-heading-color: #101412;
+  --ifm-navbar-background-color: #101412;
+  --ifm-navbar-link-color: #f6fbf8;
+  --ifm-navbar-link-hover-color: #6ee7a8;
+  --ifm-navbar-shadow: 0 10px 30px rgba(16, 20, 18, 0.22);
+  --ifm-toc-border-color: rgba(16, 20, 18, 0.14);
+  --docusaurus-highlighted-code-line-bg: rgba(36, 209, 126, 0.14);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #6ee7a8;
+  --ifm-color-primary-dark: #4fdf93;
+  --ifm-color-primary-darker: #36d884;
+  --ifm-color-primary-darkest: #24d17e;
+  --ifm-color-primary-light: #96efbf;
+  --ifm-color-primary-lighter: #bff7d9;
+  --ifm-color-primary-lightest: #dffbea;
+  --ifm-background-color: #090b0a;
+  --ifm-font-color-base: #e8f1eb;
+  --ifm-heading-color: #ffffff;
+  --ifm-navbar-background-color: #090b0a;
+  --ifm-navbar-link-color: #f6fbf8;
+  --ifm-navbar-link-hover-color: #6ee7a8;
+  --ifm-toc-border-color: rgba(246, 251, 248, 0.14);
+  --docusaurus-highlighted-code-line-bg: rgba(36, 209, 126, 0.22);
+}
+
+body,
+button,
+input,
+textarea,
+select {
+  letter-spacing: 0;
+}
+
+.navbar__brand {
+  color: #ffffff;
+  font-weight: 900;
+}
+
+.navbar__title {
+  color: #ffffff;
+}
+
+.navbar__link {
+  font-weight: 800;
+}
+
+.navbar__toggle {
+  color: #f6fbf8;
+}
+
+.button,
+.pagination-nav__link,
+.menu__link {
+  border-radius: 8px;
+}
+
+.theme-doc-markdown img {
+  border: 1px solid rgba(16, 20, 18, 0.16);
+  border-radius: 8px;
+}
+
+[data-theme='dark'] .theme-doc-markdown img {
+  border-color: rgba(246, 251, 248, 0.16);
+}
+
+.menu__link--active,
+.menu__link--active:not(.menu__link--sublist) {
+  background: rgba(36, 209, 126, 0.14);
+  color: var(--ifm-color-primary);
+  font-weight: 800;
+}
+
+.table-of-contents__link--active,
+.table-of-contents__link:hover {
+  color: var(--ifm-color-primary);
+}
+
+.breadcrumbs__link {
+  border-radius: 8px;
+}
+
+.footer--dark {
+  --ifm-footer-background-color: #090b0a;
+  border-top: 1px solid rgba(246, 251, 248, 0.1);
+}
+
+.pentest-hero {
+  background:
+    linear-gradient(135deg, rgba(36, 209, 126, 0.12), rgba(32, 197, 214, 0.08)),
+    var(--ifm-background-surface-color, rgba(16, 20, 18, 0.02));
+  border: 1px solid rgba(36, 209, 126, 0.16);
+  border-radius: 8px;
+  display: grid;
+  gap: 1.5rem;
+  margin: 1.5rem 0 2rem;
+  padding: 1.75rem;
+}
+
+.pentest-kicker {
+  color: var(--ifm-color-primary);
+  font-size: 0.9rem;
+  font-weight: 800;
+  margin: 0 0 0.75rem;
+  text-transform: uppercase;
+}
+
+.pentest-hero h2 {
+  font-size: 2rem;
+  line-height: 1.15;
+  margin-bottom: 0.9rem;
+}
+
+.pentest-lead {
+  line-height: 1.7;
+}
+
+.pentest-hero .pentest-lead:last-child {
+  margin-bottom: 0;
+}
+
+.pentest-card-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.pentest-card {
+  background: rgba(16, 20, 18, 0.04);
+  border: 1px solid rgba(16, 20, 18, 0.1);
+  border-radius: 8px;
+  display: grid;
+  gap: 0.45rem;
+  padding: 1rem;
+}
+
+[data-theme='dark'] .pentest-card {
+  background: rgba(246, 251, 248, 0.04);
+  border-color: rgba(246, 251, 248, 0.1);
+}
+
+.pentest-card strong {
+  font-size: 0.88rem;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.pentest-card span {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.pentest-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.pentest-download-note {
+  background: rgba(36, 209, 126, 0.08);
+  border: 1px solid rgba(36, 209, 126, 0.14);
+  border-radius: 8px;
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding: 1.25rem;
+}
+
+.pentest-download-copy {
+  line-height: 1.7;
+}
+
+.pentest-download-note .pentest-download-copy {
+  margin: 0;
+}
+
+@media screen and (max-width: 760px) {
+  .pentest-hero {
+    padding: 1.25rem;
+  }
+
+  .pentest-hero h2 {
+    font-size: 1.7rem;
+  }
+
+  .pentest-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pentest-actions a,
+  .pentest-download-note a {
+    width: 100%;
+  }
+}
